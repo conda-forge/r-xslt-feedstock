@@ -8,7 +8,7 @@ cran_mirror:
 - https://cloud.r-project.org
 libiconv:
 - '1'
-libxml2:
+libxml2_devel:
 - '2.15'
 m2w64_c_compiler:
 - gcc
